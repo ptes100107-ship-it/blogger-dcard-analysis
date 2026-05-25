@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dcard 閒聊板最新數據與情感分析報告 - Shane's Blog</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Load ApexCharts for stunning interactive charts -->
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Shane's Blog <span>Data</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="dcard-analysis.html" class="active">Dcard 分析報告</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main>
+    
+    <!-- Title Section -->
+    <div style="margin-bottom: 2.5rem;">
+      <a href="index.html" style="color: var(--text-secondary); display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.9rem; margin-bottom: 1rem; transition: var(--transition-smooth);" onmouseover="this.style.color='var(--text-primary)'" onmouseout="this.style.color='var(--text-secondary)'">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        返回首頁
+      </a>
+      <h1 style="font-family: var(--font-title); font-size: 2.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em;">
+        Dcard 閒聊板最新數據與情感分析報告
+      </h1>
+      <p style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 1.05rem;">
+        基於 Firecrawl 動態抓取、Jieba 中文斷詞與 SnowNLP 情緒傾向演算法的即時分析報告
+      </p>
+    </div>
+
+    <!-- Stat Dashboard -->
+    <div class="dashboard-grid">
+      <!-- Total Posts -->
+      <div class="glass-card stat-card">
+        <div class="stat-label">分析文章總數</div>
+        <div class="stat-val" id="stat-total-posts">--</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted);">Dcard 閒聊板 (Latest)</div>
+      </div>
+      <!-- Average Sentiment -->
+      <div class="glass-card stat-card">
+        <div class="stat-label">平均情緒指數</div>
+        <div class="stat-val" id="stat-avg-sentiment">--</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted);">(0.00 負向 - 1.00 正向)</div>
+      </div>
+      <!-- Overall Mood -->
+      <div class="glass-card stat-card">
+        <div class="stat-label">板塊整體氛圍</div>
+        <div class="stat-val" id="stat-overall-mood" style="background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">--</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted);">依貼文情緒權重加權</div>
+      </div>
+    </div>
+
+    <!-- Charts Grid -->
+    <div class="charts-grid">
+      <!-- Word Frequency Chart -->
+      <div class="glass-card chart-container">
+        <div class="chart-title">高頻關鍵字熱度排行 (Top 15)</div>
+        <div id="chart-keywords" style="min-height: 350px;"></div>
+      </div>
+      <!-- Sentiment Distribution -->
+      <div class="glass-card chart-container">
+        <div class="chart-title">網友情緒分佈佔比</div>
+        <div id="chart-sentiment" style="min-height: 350px;"></div>
+      </div>
+    </div>
+
+    <!-- Data Table Section -->
+    <section class="glass-card" style="padding: 2.5rem;">
+      <h2 style="font-family: var(--font-title); font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+        📄 抓取貼文原始數據及情感分析表
+      </h2>
+      <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 2rem;">
+        點擊貼文標題可直接跳轉至 Dcard 論壇閱讀原文。情緒傾向分數小於 0.40 為負向，大於 0.60 為正向，其餘為中性。
+      </p>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 5%;">#</th>
+              <th style="width: 45%;">文章標題</th>
+              <th style="width: 15%;">發文作者/學校</th>
+              <th style="width: 10%;">時間</th>
+              <th style="width: 13%;">情緒傾向分數</th>
+              <th style="width: 12%;">判定標籤</th>
+            </tr>
+          </thead>
+          <tbody id="posts-table-body">
+            <!-- Dynamic Injection -->
+            <tr>
+              <td colspan="6" style="text-align: center; color: var(--text-muted); padding: 3rem;">數據載入中，請稍候...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Shane's Blog. Powered by Antigravity AI.</p>
+  </footer>
+
+  <!-- Frontend Logic -->
+  <script src="app.js"></script>
+
+</body>
+</html>

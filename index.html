@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shane's Blog - 數據與生活隨筆</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">Shane's Blog <span>Data</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">首頁</a></li>
+        <li><a href="dcard-analysis.html">Dcard 分析報告</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <h1>探尋<span>數據</span>背後的生活溫度</h1>
+      <p>這裡分享關於資料科學、文字分析、網頁爬蟲以及大學生日常生活的思考隨筆。</p>
+      <div style="display: flex; gap: 1rem; justify-content: center;">
+        <a href="dcard-analysis.html" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+          查看最新 Dcard 分析報告
+        </a>
+        <a href="#articles" class="btn btn-secondary">瀏覽所有文章</a>
+      </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles">
+      <h2 style="font-family: var(--font-title); font-size: 1.8rem; margin-bottom: 1.5rem; letter-spacing: -0.01em;">精選文章</h2>
+      
+      <div class="posts-grid">
+        
+        <!-- Post 1 (Dcard Analysis Report Card) -->
+        <article class="glass-card post-card" style="border-color: rgba(6, 182, 212, 0.25); box-shadow: 0 4px 20px rgba(6, 182, 212, 0.1);">
+          <div class="post-meta">
+            <span class="tag" style="background: rgba(6, 182, 212, 0.15); color: var(--accent-cyan);">數據分析</span>
+            <span>2026-05-25</span>
+          </div>
+          <h3>Dcard 閒聊板最新數據與情感分析報告</h3>
+          <p>本研究利用 Firecrawl 對 Dcard 閒聊板最新 30 則網友討論資料進行抓取，並結合 Python Jieba 中文斷詞與 SnowNLP 情感倾向分析模型，為大眾展示當前社群論壇上的主要話題焦點與情緒光譜。</p>
+          <div class="post-footer">
+            <div class="post-author">
+              <div class="post-author-avatar" style="background: var(--gradient-primary);"></div>
+              <span>Shane Huang</span>
+            </div>
+            <a href="dcard-analysis.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">閱讀報告</a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="glass-card post-card">
+          <div class="post-meta">
+            <span class="tag" style="background: rgba(139, 92, 246, 0.1); color: var(--accent-purple);">技術探討</span>
+            <span>2026-05-18</span>
+          </div>
+          <h3>如何利用 AI 打造全自動化網頁爬蟲與數據流</h3>
+          <p>隨著 Model Context Protocol (MCP) 以及新型爬蟲框架的出現，現代 AI Agent 已經能夠自適應網頁變更、繞過動態載入瓶頸。本文分享如何透過 Firecrawl 搭配程式庫建置一個穩定的中文文本監控流。</p>
+          <div class="post-footer">
+            <div class="post-author">
+              <div class="post-author-avatar"></div>
+              <span>Shane Huang</span>
+            </div>
+            <a href="#" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">閱讀全文</a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="glass-card post-card">
+          <div class="post-meta">
+            <span class="tag" style="background: rgba(59, 130, 246, 0.1); color: var(--accent-blue);">大學甘苦</span>
+            <span>2026-05-10</span>
+          </div>
+          <h3>大學生交往觀念與生物統計作業隨筆</h3>
+          <p>最近做了一份關於「台灣大學生交往觀念與放棄追求因素」的生物統計問卷。透過簡單的統計抽樣分析，我們發現當代青年在社群時代的交往動能出現了顯著的「內耗」與「戒色」趨勢，這是一篇有趣的社會學探討。</p>
+          <div class="post-footer">
+            <div class="post-author">
+              <div class="post-author-avatar"></div>
+              <span>Shane Huang</span>
+            </div>
+            <a href="#" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">閱讀全文</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Shane's Blog. Powered by Antigravity AI.</p>
+  </footer>
+
+</body>
+</html>
